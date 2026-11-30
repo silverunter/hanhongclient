@@ -1,0 +1,32 @@
+# Gradle
+.gradle/
+build/
+out/
+run/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Backups of local jars
+backup/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+# Logs / crash dumps
+*.log
+logs/
+crash-reports/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Java
+*.class
+hs_err_pid*

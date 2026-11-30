@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "hanhongclient",
+  "version": "${version}",
+  "name": "HanHongClient",
+  "description": "HanHong Client - a modern combat utility client for Minecraft.",
+  "authors": [
+    "HanHong"
+  ],
+  "license": "MIT",
+  "icon": "assets/hanhongclient/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.hanhong.client.HanHongClient"
+    ],
+    "modmenu": [
+      "com.hanhong.client.integration.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "hanhongclient.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  },
+  "recommends": {
+    "modmenu": ">=17.0.0"
+  },
+  "modmenu": {
+    "badges": [
+      "client"
+    ]
+  }
+}
